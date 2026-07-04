@@ -29,10 +29,11 @@ This project was created to practice:
 
 ## 👨‍💻 Author
 
-**Kaniska A*S*
+**A.S. Kaniska**
 
-AI & Data Science Student | Chennai Institute of Technology
+AI & Data Science Student  
+Chennai Institute of Technology
 
----
+📧 Email: askaniska08@gmail.com  
+💼 LinkedIn: www.linkedin.com/in/a-s-kaniska
 
-⭐ Feel free to fork this repository, suggest improvements, or use it as a learning resource for basic HTML development.
