@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+	<head>
+		<title>Chennai Institute of Technology</title>
+	</head>	
+
+	<body>
+
+		<center>
+                       <img src="C:\Users\AS Kaniska\Downloads\CIT Logo.jpg" alt="Chennai Institute of Technology" width="300">
+		</center>		
+
+
+
+
+
+		<h1><b><i><u>COURSES OFFERED AT CHENNAI INSTITUTE OF TECHNOLOGY</u> :</i></b></h1>
+		<h2><i><b><mark>ENGINEERING</mark></b></i></h2>
+		<h3><ul>
+			        <li>B.E. Computer Science & Engineering</li>
+    				<li>B.E. Computer Science and Engineering (Cyber Security)</li>
+    				<li>B.E. Computer Science and Engineering (Artificial Intelligence and Machine Learning)</li>
+    				<li>B.E. Electronics & Communication Engineering</li>
+    				<li>B.E. Electronics and Communication (Advanced Communication Technology)</li>
+    				<li>B.E. Electrical & Electronics Engineering</li>
+    				<li>B.E. Electronics Engineering (VLSI Design and Technology)</li>
+    				<li>B.E. Biomedical Engineering</li>
+    				<li>B.E. Mechanical Engineering</li>
+    				<li>B.E. Mechatronics Engineering</li>
+    				<li>B.E. Civil Engineering</li>
+		</ul>
+		
+		<h2><i><b><mark>TECHNOLOGY</mark></b></i></h2>
+		<h3><ul>
+    				<li>B.Tech. Artificial Intelligence & Data Science</li>
+    				<li>B.Tech. Computer Science & Business Systems</li>
+   				<li>B.Tech. Information Technology</li>
+		</ul>
+    		
+
+
+		<h2><i><b><mark>ENTREPRENEURSHIP</mark></b></i></h2>	
+		<h3><ul>	
+				<li>Minor Degree: Innovation and Entrepreneurship</li>
+		</ul>
+
+		<h1><b><i><u>COURSE CHOSEN</u> :</i></b> B.Tech Artificial Intelligence & Data Science</h1>
+
+		<h2><b><i><mark>1. Web Development Essentials</mark></i></b></h2>
+		<ul>
+			<li><b>DESCRIPTION :</b> Learn the fundamentals of modern web development using HTML and CSS. Build responsive and visually appealing websites with industry-standard practices.</li><br>
+			<li><b>RECOMMENDED BOOKS :</b> <br><br>HTML and CSS: Design and Build Websites — Jon Duckett</br><br>Learning Web Design — Jennifer Robbins</br><br> HTML & CSS: The Complete Reference — Thomas A. Powell</br></li>
+		</ul>
+
+
+		<h2><b><i><mark>2. Python for Beginners</mark></i></b></h2>
+		<ul>
+			<li><b>DESCRIPTION :</b> Master the basics of Python programming, including variables, loops, functions, and data structures. Develop problem-solving skills through practical coding exercises.</li><br>
+			<li><b>RECOMMENDED BOOKS :</b> <br><br>Python Crash Course — Eric Matthes</br><br>Automate the Boring Stuff with Python — Al Sweigart</br><br> Think Python — Allen B. Downey</br></li>
+		</ul>
+
+		<h2><b><i><mark>3. AI Literacy</mark></i></b></h2>
+		<ul>
+			<li><b>DESCRIPTION :</b> Explore the fundamentals of Artificial Intelligence, its real-world applications, and ethical considerations. Gain an understanding of how AI is transforming industries and everyday life.</li><br>
+			<li><b>RECOMMENDED BOOKS :</b> <br><br>Artificial Intelligence: A Guide for Thinking Humans — Melanie Mitchell</br><br>Artificial Intelligence: A Modern Approach — Stuart Russell & Peter Norvig</br><br> AI Superpowers — Kai-Fu Lee</br></li>
+		</ul>
+
+
+	</body>
+
+</html>
